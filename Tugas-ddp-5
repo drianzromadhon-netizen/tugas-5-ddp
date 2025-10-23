@@ -1,0 +1,498 @@
+{
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/drianzromadhon-netizen/tugas-5-ddp/blob/main/Tugas-ddp-5\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "QKw1gbU5_5rW",
+        "outputId": "17170864-9980-46cd-de07-ea5ef9a0b9ba"
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": [
+            "Adriansyah Romadhon\n",
+            "0110125015\n",
+            "SI02\n",
+            "08581073459\n",
+            "depok\n"
+          ]
+        }
+      ],
+      "source": [
+        "nama=\"Adriansyah Romadhon\"\n",
+        "NIM=\"0110125015\"\n",
+        "kelas=\"SI02\"\n",
+        "telp=\"08581073459\"\n",
+        "domisili=\"depok\"\n",
+        "\n",
+        "print(nama)\n",
+        "print(NIM)\n",
+        "print(kelas)\n",
+        "print(telp)\n",
+        "print(domisili)"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "S9__0cYoBOXB",
+        "outputId": "8046e42e-35ab-422b-c8ed-c899d7eda569"
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": [
+            "Hirshadien Nur Ashar\n",
+            "0010125058\n",
+            "SI02\n",
+            "083139958781\n",
+            "depok\n"
+          ]
+        }
+      ],
+      "source": [
+        "nama=\"Hirshadien Nur Ashar\"\n",
+        "NIM=\"0010125058\"\n",
+        "kelas=\"SI02\"\n",
+        "telp=\"083139958781\"\n",
+        "domisili=\"depok\"\n",
+        "\n",
+        "print(nama)\n",
+        "print(NIM)\n",
+        "print(kelas)\n",
+        "print(telp)\n",
+        "print(domisili)"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "5bz88ecKEilO",
+        "outputId": "faeb1a24-9887-4b5b-8cfb-af4e7fb30d5a"
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": [
+            "77\n"
+          ]
+        }
+      ],
+      "source": [
+        "tinggi_badan = 165\n",
+        "rumus_berat_badan = 88\n",
+        "berat_ideal = tinggi_badan - rumus_berat_badan\n",
+        "print(berat_ideal)"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "colab": {
+          "background_save": true,
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "k0kBxZSeISMn",
+        "outputId": "5dab47e1-3805-46e7-d7bc-91fcd0e80d3e"
+      },
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": [
+            "========hasil========\n",
+            "jika dalam sama dengan30.0 derajat Celcius, maka dalam fahreinheit adalah 86.0\n"
+          ]
+        }
+      ],
+      "source": [
+        "Celcius=float(input(\"32\"))\n",
+        "fahreinheit=(Celcius*1.8)+32\n",
+        "print(\"========hasil========\")\n",
+        "print(f\"jika dalam sama dengan{Celcius} derajat Celcius, maka dalam fahreinheit adalah {fahreinheit}\")"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "id": "2vAe7pT1KP9f",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "outputId": "46acff17-f498-402c-fa58-57ad2ec9d3e8"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "masukan jari jari :20\n",
+            "masukan tinggi :10\n",
+            "3768.0000000000005\n",
+            "masukan jari jari :25\n",
+            "157.0\n"
+          ]
+        }
+      ],
+      "source": [
+        "# 5. buat program python untuk mencari luas dan keliling tabung\n",
+        "\n",
+        "# luas tabung\n",
+        "rumus = 2\n",
+        "pi = float(3.14)\n",
+        "jari_jari = int(input(\"masukan jari jari :\"))\n",
+        "tinggi = int(input(\"masukan tinggi :\"))\n",
+        "\n",
+        "jumlah1 = jari_jari + tinggi\n",
+        "jumlah2 = rumus * pi * jari_jari * jumlah1\n",
+        "\n",
+        "print(jumlah2)\n",
+        "\n",
+        "# keliling tabung\n",
+        "rumus = 2\n",
+        "pi = float(3.14)\n",
+        "jari_jari = int(input(\"masukan jari jari :\"))\n",
+        "\n",
+        "jumlah = rumus * pi * jari_jari\n",
+        "\n",
+        "print(jumlah)"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "nama=\"Adriansyah Romadhon\"\n",
+        "umur=\"20 Tahun\"\n",
+        "jurusan=\"Sistem Informasi\"\n",
+        "nilai_uts=\"86,5\"\n",
+        "print(\"halo\",nama)\n",
+        "print(\"umur kamu sekarang\",umur)\n",
+        "print(\"jurusan kamu\",jurusan)\n",
+        "print(\"dan nilai rata rata uts kamu\",86,5)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Ce-cRNijct4y",
+        "outputId": "dd2c8ebd-e683-4eed-f8e5-303df9fe0dfe"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "halo Adriansyah Romadhon\n",
+            "umur kamu sekarang 20 Tahun\n",
+            "jurusan kamu Sistem Informasi\n",
+            "dan nilai rata rata uts kamu 86 5\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "bilangan = int(input(\"masukan bilangan bulat:\"))\n",
+        "\n",
+        "if bilangan % 2 == 0:\n",
+        "    print(\"bilangan genap\")\n",
+        "else:\n",
+        "    print(\"bilangan ganjil\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "9rXJtvge_OoA",
+        "outputId": "5195d8fe-94fa-4aa0-c484-9d54010c4943"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "masukan bilangan bulat:6\n",
+            "bilangan genap\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "nilai = int(input(\"nilai: \"))\n",
+        "\n",
+        "if nilai >= 75:\n",
+        "   print(\"lulus\")\n",
+        "else:\n",
+        "   print(\"tidak lulus\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "lZfG1FsA_60G",
+        "outputId": "c7ef2438-86b1-41d3-c618-88ca509f6326"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "nilai: 85\n",
+            "lulus\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "usia = int(input(\"usia: \"))\n",
+        "\n",
+        "if usia >= 18:\n",
+        "   print(\"dewasa\")\n",
+        "elif usia >= 13 and usia <= 17:\n",
+        "   print(\"remaja\")\n",
+        "else:\n",
+        "   print (\"anak anak\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Gdp1SAEIAwV_",
+        "outputId": "7559e973-2175-4d24-f0f0-a20943ecdbe1"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "usia: 19\n",
+            "dewasa\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "usia = int(input(\"usia: \"))\n",
+        "\n",
+        "if usia <= 4 and usia == 1:\n",
+        "  print(\"balita\")\n",
+        "elif usia <= 0:\n",
+        "  print(\"umur tidak valid\")\n",
+        "elif usia >= 4 and usia <= 12:\n",
+        "  print(\"anak-anak\")\n",
+        "elif usia >= 13 and usia <= 17:\n",
+        "  print(\"remaja\")\n",
+        "elif usia >= 18 and usia <= 59:\n",
+        "  print(\"dewasa\")\n",
+        "\n",
+        "else:\n",
+        "  print(\"lansia\")"
+      ],
+      "metadata": {
+        "id": "DoEBv-7bm-sq",
+        "outputId": "6462a8aa-f8f4-45c4-a662-2ae40506e353",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        }
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "usia: 20\n",
+            "dewasa\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "list_belanja=[\"roti\",\"susu\",\"keju\"]\n",
+        "list_belanja.append(\"telur\")\n",
+        "list_belanja.insert(0,\"kopi\")\n",
+        "list_belanja.remove(\"susu\")\n",
+        "print(list_belanja)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "nvH5Sakc1lfA",
+        "outputId": "c45c1606-0e59-489b-e22e-e6cefe1d1447"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "['kopi', 'roti', 'keju', 'telur']\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "mylist = [\"65\" , \"75\" , \"80\"]\n",
+        "mylist.append(\"90\")\n",
+        "mylist.insert(0, \"70\")\n",
+        "mylist.remove(\"65\")\n",
+        "poplist = mylist.pop(2)\n",
+        "\n",
+        "print (mylist)"
+      ],
+      "metadata": {
+        "id": "53AEp4C__-fB",
+        "outputId": "6312ff6e-7415-4d7b-a204-1ca4d6a872d5",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        }
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "['70', '75', '90']\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "nama_teman=[]\n",
+        "nama=input(str(\"masukkan nama teman:\"))\n",
+        "nama_teman.append(nama)\n",
+        "print(nama_teman)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "c2dHZYZe3W6T",
+        "outputId": "ea52cf79-8ef6-4a27-b8f8-f9ceeb407681"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "masukkan nama teman:Hilman,hirsad,jay\n",
+            "['Hilman,hirsad,jay']\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(\"program menghitung luas bangun datar\")\n",
+        "print(\"1. persegi\")\n",
+        "print(\"2. lingkaran\")\n",
+        "print(\"3. segitiga\")\n",
+        "\n",
+        "hitung=int(input(\"memilih program (1/2/3):\"))\n",
+        "match hitung:\n",
+        "   case 1:\n",
+        "     sisi = float(input(\"masukkan panjang sisi:\"))\n",
+        "     luas = sisi * sisi\n",
+        "     print(luas)\n",
+        "   case 2:\n",
+        "     r=float(input(\"masukkan jari jari lingkaran:\"))\n",
+        "     luas = 3.14 * r * r\n",
+        "     print(luas)\n",
+        "   case 3:\n",
+        "     alas = float(input(\"masukkan alas segitiga:\"))\n",
+        "     tinggi = float(input(\"masukkan tinggi segitiga:\"))\n",
+        "     luas = 0.5 * alas * tinggi\n",
+        "     print(luas)\n",
+        "   case _:\n",
+        "     print(\"SALAH_PILIH!\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "RxMKEZY-E4LG",
+        "outputId": "d2061762-6e80-43df-aa04-be37a393d344"
+      },
+      "execution_count": 19,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "program menghitung luas bangun datar\n",
+            "1. persegi\n",
+            "2. lingkaran\n",
+            "3. segitiga\n",
+            "memilih program (1/2/3):2\n",
+            "masukkan jari jari lingkaran:14\n",
+            "615.44\n"
+          ]
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyOQI+hq7RH2aQpVK9h6KidK",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "display_name": "Python 3",
+      "name": "python3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "nbformat": 4,
+  "nbformat_minor": 0
+}
